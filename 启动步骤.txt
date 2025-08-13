@@ -1,0 +1,4 @@
+启动后端
+C:\Users\yang\Desktop\TodoApp01\backend> python -m app.main
+启动前端
+C:\Users\yang\Desktop\TodoApp01\front> npm run dev     
